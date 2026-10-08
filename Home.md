@@ -9,9 +9,9 @@ Jookas AI Autopilot writes, checks and publishes SEO articles on your WordPress 
 
 ## Pages in this wiki
 
-- [Getting started](/wiki/Getting_started) — install, setup wizard, first article
-- [Settings reference](/wiki/Settings_reference) — every tab and setting, explained
-- [Troubleshooting](/wiki/Troubleshooting) — the most common issues and fixes
-- [FAQ](/wiki/FAQ) — providers, keys, limits, Pro history
+- [Getting started](https://github.com/jookySK/ai-autopilot/wiki/Getting-started) — install, setup wizard, first article
+- [Settings reference](https://github.com/jookySK/ai-autopilot/wiki/Settings-reference) — every tab and setting, explained
+- [Troubleshooting](https://github.com/jookySK/ai-autopilot/wiki/Troubleshooting) — the most common issues and fixes
+- [FAQ](https://github.com/jookySK/ai-autopilot/wiki/FAQ) — providers, keys, limits, Pro history
 
 Plugin page: https://wordpress.org/plugins/jookas-ai-autopilot/ · GitHub releases: see the `ai-autopilot` repository.
